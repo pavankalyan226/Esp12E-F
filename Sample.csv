@@ -1,0 +1,17 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+"C1,C2",2,10uf,,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+"C3,C4,C5,C6,C8",5,100nf,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,
+C7,1,1uf,,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+D1,1,SS14,,,,Diode_SMD:D_SMA,https://www.vishay.com/docs/88746/ss12.pdf
+D2,1,LED,,,,LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder,
+J1,1,USB2.0_16P,,,,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,https://www.usb.org/sites/default/files/documents/usb_type-c.zip
+"J2,J3",2,Conn_01x08_Pin,,,,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,
+"Q1,Q2",2,Q_NPN_BEC,,,,Package_TO_SOT_SMD:SOT-23,
+"R1,R2",2,5.1k,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+R3,1,1k,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+"R4,R5,R6,R7,R8,R9",6,10k,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,
+"SW1_RST1,SW2_BOOT1",2,SW_SPST,,,,Button_Switch_SMD:SW_SPST_TL3342,
+U1,1,CH340C,,,,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf
+U2,1,ESP-12F,,,,RF_Module:ESP-12E,http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf
+U3,1,AP2112K-3.3,,,,Package_TO_SOT_SMD:SOT-23-5,https://www.diodes.com/assets/Datasheets/AP2112.pdf
+U4,1,USBLC6-2SC6,,,,Package_TO_SOT_SMD:SOT-23-6,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
