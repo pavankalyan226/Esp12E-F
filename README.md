@@ -515,7 +515,11 @@ The next stage is **prototype manufacturing, hardware bring-up, and functional v
 
 # 👨‍💻 Author
 
-**Pavan Kalyan**
+**Pavan Kalyan Karedla**
+
+📧 Email: karedlapavankalyan@gmail.com  
+💼 LinkedIn: https://www.linkedin.com/in/pavankalyan226/  
+💻 GitHub: https://github.com/pavankalyan226
 
 **Focus Areas:**
 
